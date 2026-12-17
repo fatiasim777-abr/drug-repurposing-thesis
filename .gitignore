@@ -1,0 +1,21 @@
+# data (too large for GitHub)
+lincs_data/
+chembl_data/
+geo_data/
+geo_clean/
+opentargets_data/
+
+# results
+signatures/
+reversal/
+chembl_results/
+opentargets_results/
+integrated_score/
+benchmark/
+shortlist/
+reference_data/
+tables/
+
+# python
+__pycache__/
+.ipynb_checkpoints/
